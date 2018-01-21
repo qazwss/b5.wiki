@@ -1,0 +1,2 @@
+Bugün savaşçı dizisinin yeni bölümü Star TV de yayınlandı. 28.bölüm ü yayınlanan diziyi sitemizden 720p kalitesinde tek parça olarak indirip, yükleyebilirsiniz. Keyifli seyirler dileriz. 
+[savaşçı 28.bölüm hd indir](http://indir.ninja/diziler/savasci-28-bolum-21-01-2018-720p-hd-indir/)
